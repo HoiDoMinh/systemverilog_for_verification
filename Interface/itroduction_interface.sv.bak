@@ -1,0 +1,42 @@
+interface my_if(input logic clk, reset_n);
+    logic [7:0] addr, data;
+    logic wr_en, rd_en;    // s?a tên rd_ed -> rd_en
+endinterface
+
+
+module my_master(my_if b);
+    always @(posedge b.clk or negedge b.reset_n) begin
+        if (!b.reset_n) 
+            b.data <= 8'h00;
+        else if (b.wr_en) 
+            b.data <= b.addr;
+    end
+endmodule
+
+
+module top;
+    logic clk, reset_n;
+
+    // Kh?i t?o interface (g?n clock/reset)
+    my_if if_ex(clk, reset_n);
+
+    // G?n interface vào module master
+    my_master m_master(if_ex);
+
+    // T?o xung clock
+    initial clk = 0;
+    always #5 clk = ~clk;
+
+    // Kích ho?t reset và stimulus
+    initial begin
+        reset_n = 0;
+        if_ex.addr = 8'hAA;
+        if_ex.wr_en = 0;
+
+        #12 reset_n = 1;       // b? reset
+        #10 if_ex.wr_en = 1;   // ghi d? li?u
+        #10 if_ex.wr_en = 0;
+        #30 $finish;
+    end
+endmodule
+

@@ -1,0 +1,40 @@
+D:/DATA/ModelSIm/tb.sv {1 {vlog -work work -sv D:/DATA/ModelSIm/tb.sv
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}} D:/DATA/ModelSIm/full_adder.sv {1 {vlog -work work -sv {D:\DATA\ModelSIm\full_adder.sv}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module full_adder
+
+Top level modules:
+	full_adder
+
+} {} {}} D:/DATA/ModelSIm/tb1.sv {2 {vlog -work work -sv {D:\DATA\ModelSIm\tb1.sv}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb1
+** Warning: D:\DATA\ModelSIm\tb1.sv(7): (vlog-LRM-2897) Using non-standard foreach loop variable list syntax.
+
+
+Top level modules:
+	tb1
+
+} {} {}} D:/DATA/ModelSIm/tb_full_adder.sv {1 {vlog -work work -sv {D:\DATA\ModelSIm\tb_full_adder.sv}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb_full_adder
+
+Top level modules:
+	tb_full_adder
+
+} {} {}} D:/DATA/ModelSIm/tb2.sv {2 {vlog -work work -sv {D:\DATA\ModelSIm\tb2.sv}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb2
+** Warning: D:\DATA\ModelSIm\tb2.sv(7): (vlog-LRM-2897) Using non-standard foreach loop variable list syntax.
+
+
+Top level modules:
+	tb2
+
+} {} {}}

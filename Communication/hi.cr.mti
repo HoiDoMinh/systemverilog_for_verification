@@ -1,0 +1,61 @@
+D:/DATA/ModelSIm/SYSVERILOG/Communication/mail_box.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/mail_box.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/mailbox_unbounded.sv {0 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_unbounded.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mb_basic
+** Error: (vlog-13069) D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_unbounded.sv(5): near "int": syntax error, unexpected "SystemVerilog keyword 'int'".
+** Error: (vlog-13069) D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_unbounded.sv(10): near "end": syntax error, unexpected end.
+
+} {4.0 6.0} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/semaphore.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module semaphore_ex
+
+Top level modules:
+	semaphore_ex
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/mailbox_ex.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_ex.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mailbox_example
+
+Top level modules:
+	mailbox_example
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/mailbox_cuphap.sv {0 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_cuphap.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+** Error: D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_cuphap.sv(4): (vlog-2730) Undefined variable: 'T'.
+** Error: (vlog-13069) D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_cuphap.sv(6): near "=": syntax error, unexpected '='.
+** Error: D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_cuphap.sv(6): (vlog-13205) Syntax error found in the scope following 'mb'. Is there a missing '::'?
+
+} {3.0 6.0} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/fork_join_any.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_any.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fork_join_any
+
+Top level modules:
+	fork_join_any
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/forkjoin_block.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/forkjoin_block.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/fork_join_none.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_none.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fork_join_none
+
+Top level modules:
+	fork_join_none
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/semaphore1.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore1.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module semaphore_ex1
+
+Top level modules:
+	semaphore_ex1
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/Communication/fork_join.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fork_join_all
+
+Top level modules:
+	fork_join_all
+
+} {} {}}

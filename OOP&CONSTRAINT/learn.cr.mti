@@ -1,0 +1,45 @@
+D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv {0 vlog\ -work\ work\ -sv\ -stats=none\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv\nModel\ Technology\ ModelSim\ -\ Intel\ FPGA\ Edition\ vlog\ 10.5b\ Compiler\ 2016.10\ Oct\ \ 5\ 2016\n**\ Error:\ (vlog-13069)\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv(6):\ near\ \"\;\":\ syntax\ error,\ unexpected\ '\;',\ expecting\ ','\ or\ '\}'.\n**\ Error:\ (vlog-13069)\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv(7):\ near\ \"\;\":\ syntax\ error,\ unexpected\ '\;',\ expecting\ ','\ or\ '\}'.\n**\ Error:\ (vlog-13069)\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv(23):\ near\ \"=\":\ syntax\ error,\ unexpected\ '=',\ expecting\ '('.\n**\ Error:\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv(26):\ (vlog-13161)\ unexpected\ '\$display',\ expecting\ elaboration\ system\ task\ \$fatal/\$error/\$warning/\$info.\n**\ Error:\ (vlog-13069)\ D:/DATA/ModelSIm/SYSVERILOG/OOP/dist_constraint.sv(28):\ near\ \"end\":\ syntax\ error,\ unexpected\ end.\n\n {3.0 8.0} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/distribution_randomize.sv {0 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/distribution_randomize.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+** Error: (vlog-13069) D:/DATA/ModelSIm/SYSVERILOG/OOP/distribution_randomize.sv(4): near ":=": syntax error, unexpected :=.
+** Error: (vlog-13069) D:/DATA/ModelSIm/SYSVERILOG/OOP/distribution_randomize.sv(21): near "endmodule": syntax error, unexpected endmodule.
+
+} {3.0 5.0} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/pure_abstract_class.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/pure_abstract_class.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling package pure_abstract_class_sv_unit
+-- Compiling module abstract_class
+
+Top level modules:
+	abstract_class
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/static.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/static.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling package static_sv_unit
+-- Compiling module tb3
+
+Top level modules:
+	tb3
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/deep_copy.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/deep_copy.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/abstract_class.sv {1 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/abstract_class.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling package abstract_class_sv_unit
+-- Compiling module virtual_class_ex
+
+Top level modules:
+	virtual_class_ex
+
+} {} {}} D:/DATA/ModelSIm/SYSVERILOG/OOP/inheritance.sv {2 {vlog -work work -sv -stats=none D:/DATA/ModelSIm/SYSVERILOG/OOP/inheritance.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+** Warning: D:/DATA/ModelSIm/SYSVERILOG/OOP/inheritance.sv(22): (vlog-2244) Variable 'A' is implicitly static. You must either explicitly declare it as static or automatic
+or remove the initialization in the declaration of variable.
+-- Compiling package inheritance_sv_unit
+-- Compiling module inheritance_ex
+** Warning: D:/DATA/ModelSIm/SYSVERILOG/OOP/inheritance.sv(22): (vlog-2244) Variable 'A' is implicitly static. You must either explicitly declare it as static or automatic
+or remove the initialization in the declaration of variable.
+
+Top level modules:
+	inheritance_ex
+
+} {} {}}

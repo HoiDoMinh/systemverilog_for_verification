@@ -1,0 +1,232 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/DATA/ModelSIm/SYSVERILOG/Interface
+vconstraint_ex
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+DXx4 work 22 forkjoin_block_sv_unit 0 22 1Jh;LN6dgoJzREA2WOk5j2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 >T54@7[_NI4aIecFF:ceJ3
+Io2F<I9aj^>Z1IXIlSom`U2
+!s105 forkjoin_block_sv_unit
+S1
+Z2 dD:/DATA/ModelSIm/SYSVERILOG/Communication
+Z3 w1755614166
+Z4 8D:/DATA/ModelSIm/SYSVERILOG/Communication/forkjoin_block.sv
+Z5 FD:/DATA/ModelSIm/SYSVERILOG/Communication/forkjoin_block.sv
+L0 12
+Z6 OV;L;10.5b;63
+Z7 !s108 1755614167.000000
+Z8 !s107 D:/DATA/ModelSIm/SYSVERILOG/Communication/forkjoin_block.sv|
+Z9 !s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSIm/SYSVERILOG/Communication/forkjoin_block.sv|
+!i113 1
+Z10 o-work work -sv
+Z11 tCvgOpt 0
+vfork_join_all
+Z12 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z13 !s110 1757403543
+!i10b 1
+!s100 :]=aVfhlI1BFMd]YP`PQ50
+Z14 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ib_0Y=9SmekP42=Z?O@lG40
+R1
+S1
+Z15 dD:/DATA/ModelSim/SYSVERILOG/Communication
+w1755614787
+8D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/fork_join.sv
+!i122 0
+L0 5 14
+Z16 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z17 !s108 1757403543.000000
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join.sv|
+!i113 1
+R10
+R11
+vfork_join_any
+R12
+R13
+!i10b 1
+!s100 AjUda]@m=jJkVCIXEM[lZ0
+R14
+IW76daXZn]AYIinKTCHT;60
+R1
+S1
+R15
+w1755615033
+8D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_any.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_any.sv
+!i122 2
+L0 6 14
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_any.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_any.sv|
+!i113 1
+R10
+R11
+vfork_join_none
+R12
+R13
+!i10b 1
+!s100 QBz2>m`MTSYGD@C8z?O4B2
+R14
+IZzmeKA7`m8lf2@5<WJO_^1
+R1
+S1
+R15
+w1755614885
+8D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_none.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_none.sv
+!i122 1
+L0 4 14
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_none.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/fork_join_none.sv|
+!i113 1
+R10
+R11
+Xforkjoin_block_sv_unit
+R0
+V1Jh;LN6dgoJzREA2WOk5j2
+r1
+!s85 0
+31
+!i10b 1
+!s100 3GJEKf^OhKSU^jbOJM1H81
+I1Jh;LN6dgoJzREA2WOk5j2
+!i103 1
+S1
+R2
+R3
+R4
+R5
+L0 2
+R6
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vmailbox_example
+R12
+R13
+!i10b 1
+!s100 8zDadN]i:N_I26S@i9b`J2
+R14
+ICFBbXYMKDQY]0Eo^EAm=J1
+R1
+S1
+R15
+w1755619113
+8D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_ex.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_ex.sv
+!i122 3
+L0 2 24
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_ex.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/mailbox_ex.sv|
+!i113 1
+R10
+R11
+vsemaphore_ex
+R12
+R13
+!i10b 1
+!s100 Ek4=N5AzL8jO1c`JQYNmE1
+R14
+IOK7V:jkO_N2Pb57ml:ze[0
+R1
+S1
+R15
+w1755666347
+8D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/semaphore.sv
+!i122 4
+L0 16 28
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore.sv|
+!i113 1
+R10
+R11
+vsemaphore_ex1
+R12
+R13
+!i10b 1
+!s100 KK:[GSM06C28EWlQZf^F=3
+R14
+IjKcThJB8C35[lk7^c7@dP3
+R1
+S1
+R15
+w1755666492
+8D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore1.sv
+FD:/DATA/ModelSim/SYSVERILOG/Communication/semaphore1.sv
+!i122 5
+L0 2 42
+R16
+r1
+!s85 0
+31
+R17
+!s107 D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore1.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSim/SYSVERILOG/Communication/semaphore1.sv|
+!i113 1
+R10
+R11
+vtb
+R0
+!s110 1755174565
+!i10b 1
+!s100 D@EPE2fFIgARPkzgHTDMO3
+I52OiioC7;jWbATfKG<A[?0
+R1
+!s105 event_scheduler_sv_unit
+S1
+R2
+w1755161892
+8D:/DATA/ModelSIm/SYSVERILOG/Communication/event_scheduler.sv
+FD:/DATA/ModelSIm/SYSVERILOG/Communication/event_scheduler.sv
+L0 1
+R6
+r1
+!s85 0
+31
+!s108 1755174565.000000
+!s107 D:/DATA/ModelSIm/SYSVERILOG/Communication/event_scheduler.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/DATA/ModelSIm/SYSVERILOG/Communication/event_scheduler.sv|
+!i113 1
+R10
+R11

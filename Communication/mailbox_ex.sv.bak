@@ -1,0 +1,25 @@
+
+module mailbox_example;
+
+mailbox m_box;
+int data;
+initial begin
+	m_box = new();
+	fork  //producer or sender
+		//thread 1
+		begin
+			for(int i=0;i<10;i++) begin
+				$display("producer sending data : %0d",i);
+				m_box.put(i);
+			end
+		end
+    		//thread 2
+		begin
+			for(int i=0;i<10;i++) begin
+				$display("receiver receiving data : %0d",i);
+				m_box.get(i);
+			end
+		end
+	join 
+end
+endmodule 
